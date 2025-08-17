@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+.manrope-font {
+    font-family: "Manrope", sans-serif;
+
+}
+
+/* seared style */
+
+.drak-3{
+    color: rgb(119, 115, 115);
+}
+
+
+.btn {
+    color: rgba(255, 255, 255, 1);
+    /* padding: 13px 8px; */
+    border-radius: 6px;
+    /* background: linear-gradient(270.00deg, rgba(255, 0, 0, 1), rgba(255, 137.00003051757812, 55.999996185302734, 1) 100%); */
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.featured-card {
+    border-radius: 10px;
+
+    background: linear-gradient(180.00deg, rgba(244, 244, 244, 1), rgba(244, 244, 244, 0) 100%);
+   
+    text-align: center;
+}
+
+
+/* banner style */
+/* .banner {
+    max-width: 1060px;
+    margin: 0 auto;
+} */
